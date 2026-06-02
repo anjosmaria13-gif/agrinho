@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Agricultura Vertical & Sistemas Controlados</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Roboto:wght@300;400&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="logo">
+                <span>🌱</span>
+                <h1>Agricultura Vertical</h1>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link">Início</a></li>
+                <li><a href="#embrapa" class="nav-link">Embrapa</a></li>
+                <li><a href="#nasa" class="nav-link">NASA</a></li>
+                <li><a href="#fao" class="nav-link">FAO</a></li>
+                <li><a href="#pesquisas" class="nav-link">Pesquisas</a></li>
+                <li><a href="#tecnologias" class="nav-link">Tecnologias</a></li>
+                <li><a href="#conclusao" class="nav-link">Conclusão</a></li>
+            </ul>
+            <div class="controls">
+                <button id="dark-mode-toggle" class="btn-toggle">🌙</button>
+                <button id="menu-toggle" class="btn-menu">☰</button>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- HERO / CAPA -->
+        <section id="home" class="hero">
+            <div class="hero-content">
+                <div class="hero-text">
+                    <h1>Agricultura Vertical</h1>
+                    <h2>&amp; Sistemas Controlados</h2>
+                    <p class="author">Maria Clara • N° 23 - 2º G</p>
+                    <button onclick="document.getElementById('embrapa').scrollIntoView({ behavior: 'smooth' })" class="btn-primary">
+                        Explorar Pesquisas
+                    </button>
+                </div>
+                <div class="hero-image">
+                    <img src="https://picsum.photos/id/1015/600/700" alt="Torre de agricultura vertical" class="hero-img">
+                </div>
+            </div>
+        </section>
+
+        <!-- EMBRAPA -->
+        <section id="embrapa" class="section">
+            <div class="section-header">
+                <h2>Pesquisa da Embrapa</h2>
+            </div>
+            <div class="content-grid">
+                <div class="text-content">
+                    <p>A Empresa Brasileira de Pesquisa Agropecuária (Embrapa) desenvolve pesquisas sobre fazendas verticais e sistemas de cultivo controlado no Brasil.</p>
+                    <ul>
+                        <li>As plantas podem ser cultivadas sem solo, usando hidroponia.</li>
+                        <li>Sensores controlam temperatura, luz e nutrientes.</li>
+                        <li>A iluminação LED substitui a luz solar.</li>
+                        <li>Produção durante todo o ano, independentemente do clima.</li>
+                    </ul>
+                </div>
+                <div class="image-content">
+                    <img src="https://picsum.photos/id/1077/500/400" alt="Pesquisa Embrapa" class="section-img">
+                </div>
+            </div>
+        </section>
+
+        <!-- NASA -->
+        <section id="nasa" class="section">
+            <div class="section-header">
+                <h2>Pesquisa da NASA</h2>
+            </div>
+            <div class="content-grid reverse">
+                <div class="text-content">
+                    <p>A NASA realiza pesquisas desde os anos 1980 para produzir alimentos no espaço. Criaram o "Biomass Production Chamber".</p>
+                    <ul>
+                        <li>Prateleiras empilhadas</li>
+                        <li>Reutilização contínua de água</li>
+                        <li>Iluminação artificial controlada</li>
+                        <li>Ambiente totalmente fechado</li>
+                    </ul>
+                </div>
+                <div class="image-content">
+                    <img src="https://picsum.photos/id/201/500/400" alt="Pesquisa NASA" class="section-img">
+                </div>
+            </div>
+        </section>
+
+        <!-- FAO -->
+        <section id="fao" class="section">
+            <div class="section-header">
+                <h2>Pesquisa da FAO</h2>
+            </div>
+            <div class="content-grid">
+                <div class="text-content">
+                    <p>A FAO estuda a agricultura vertical como solução para o crescimento populacional até 2050.</p>
+                    <ul>
+                        <li>Reduz desperdício de água</li>
+                        <li>Produz alimentos perto das cidades</li>
+                        <li>Diminui transporte e desmatamento</li>
+                    </ul>
+                    <div class="highlight">
+                        <strong>Desafios:</strong> Alto custo energético e investimento inicial.
+                    </div>
+                </div>
+                <div class="image-content">
+                    <img src="https://picsum.photos/id/133/500/400" alt="FAO" class="section-img">
+                </div>
+            </div>
+        </section>
+
+        <!-- PESQUISAS CIENTÍFICAS -->
+        <section id="pesquisas" class="section bg-alt">
+            <div class="section-header">
+                <h2>Pesquisas Científicas Internacionais</h2>
+            </div>
+            <div class="cards-grid">
+                <div class="card">
+                    <h3>Inteligência Artificial</h3>
+                    <ul>
+                        <li>Controle automático de luz e irrigação</li>
+                        <li>Detecção de doenças</li>
+                        <li>Economia de energia</li>
+                    </ul>
+                </div>
+                <div class="card">
+                    <h3>Controle Automático</h3>
+                    <ul>
+                        <li>Modelos matemáticos</li>
+                        <li>Aumento de produtividade</li>
+                        <li>Redução de desperdícios</li>
+                    </ul>
+                </div>
+                <div class="card">
+                    <h3>Robôs Agrícolas</h3>
+                    <ul>
+                        <li>Colheita automatizada</li>
+                        <li>Monitoramento de plantas</li>
+                        <li>Culturas: Morango, Tomate, Alface...</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- GALERIA -->
+        <section id="tecnologias" class="section">
+            <div class="section-header">
+                <h2>Galeria de Sistemas Verticais</h2>
+            </div>
+            <div class="gallery" id="gallery">
+                <!-- Populated by JS -->
+            </div>
+        </section>
+
+        <!-- CONCLUSÃO -->
+        <section id="conclusao" class="section conclusion">
+            <div class="conclusion-content">
+                <h2>Conclusão Geral</h2>
+                <p>As pesquisas mostram que a agricultura vertical e os sistemas controlados podem transformar a produção de alimentos no futuro. Economizam água, espaço e permitem cultivo em cidades e locais sem terra fértil.</p>
+                <div class="stats">
+                    <div class="stat-item">
+                        <span class="number">90%</span>
+                        <span class="label">Menos água</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="number">365</span>
+                        <span class="label">Dias/ano</span>
+                    </div>
+                    <div class="stat-item">
+                        <span class="number">10x</span>
+                        <span class="label">Mais produtivo</span>
+                    </div>
+                </div>
+                <button onclick="showQuiz()" class="btn-primary">Teste seus conhecimentos</button>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Projeto Agrinho 2026 • Maria Clara N°23 - 2ºG</p>
+        <p>Referência: Documento de pesquisa sobre Agricultura Vertical</p>
+    </footer>
+
+    <!-- MODAL QUIZ -->
+    <div id="quiz-modal" class="modal">
+        <div class="modal-content">
+            <span class="close" onclick="closeQuiz()">&times;</span>
+            <h2>Quiz: Agricultura Vertical</h2>
+            <div id="quiz-question"></div>
+            <div id="quiz-options" class="options"></div>
+            <button id="next-btn" onclick="nextQuestion()" style="display:none;">Próxima</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
